@@ -6,9 +6,7 @@
 
 A side-scrolling, grid-based Java game inspired by Stranger Things — search for Will while dodging monsters in the forest. Built in 2017, one of my earliest programming projects.
 
-<p align="center">
-  <img src="intro.png" width="550" alt="Game instructions screen">
-</p>
+
 
 ---
 
